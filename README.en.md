@@ -1,4 +1,4 @@
-# Niuma Arbitration (牛马仲裁)
+# Workhorse Arbitration (牛马仲裁)【Workhorse Lie-Flat】Mini Program
 
 **A labor-rights field guide that gets you to the right door in 30 seconds.**
 
